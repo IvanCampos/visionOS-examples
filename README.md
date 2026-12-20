@@ -47,6 +47,7 @@ Accelerators for Spatial Computing
 | [SGM Examples](https://github.com/ynagatomo/SGMExamples) | From [@ynagatomo](https://github.com/ynagatomo), a collection of Shader Graph Materials | 
 | [visionOS Developer Group](https://www.linkedin.com/groups/12922559/) | visionOS Developer Group on LinkedIn | 
 | [Step Into Vision](https://stepinto.vision) | Explore, learn, and build Step Into the world of visionOS development with SwiftUI, RealityKit, and ARKit. | 
+| [visionOS.fan](https://visionos.fan/) | Weekly Apple Vision Pro & visionOS newsletter (1,200+ subscribers) covering updates, apps, open-source tools, and free community submissions. |
 | | | 
 | | | 
 | | | 
